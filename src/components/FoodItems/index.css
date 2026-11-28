@@ -1,0 +1,120 @@
+.food-item-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.food-item-img {
+  width: 150px;
+  height: 112px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.food-item-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.food-item-name {
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 22px;
+  color: #334155;
+  margin: 0;
+}
+
+.food-item-cost-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #334155;
+}
+
+.food-rupee-icon {
+  font-size: 12px;
+}
+
+.food-item-cost {
+  font-weight: 500;
+}
+
+.food-item-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.food-star-icon {
+  color: #ffcc00;
+  font-size: 14px;
+}
+
+.food-item-rating {
+  font-weight: 700;
+  font-size: 14px;
+  color: #0f172a;
+}
+
+.add-food-item-btn {
+  margin-top: 4px;
+  padding: 6px 18px;
+  background-color: transparent;
+  border: 2px solid #ffa412;
+  border-radius: 8px;
+  color: #ffa412;
+  font-weight: 600;
+  font-size: 12px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.add-food-item-btn:hover {
+  background-color: #ffa412;
+  color: #ffffff;
+}
+
+.food-quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.quantity-control-btn {
+  width: 24px;
+  height: 24px;
+  border: 1px solid #475569;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.quantity-control-btn:hover {
+  background-color: #f1f5f9;
+}
+
+.active-food-count {
+  font-weight: 600;
+  font-size: 15px;
+  color: #475569;
+}
+
+@media screen and (min-width: 768px) {
+  .food-item-img {
+    width: 220px;
+    height: 145px;
+  }
+
+  .food-item-name {
+    font-size: 18px;
+  }
+}

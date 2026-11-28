@@ -1,0 +1,116 @@
+.restaurants-header-container {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.restaurants-header-top {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.popular-restaurants-heading {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  color: #183b56;
+  margin: 0 0 6px;
+}
+
+.popular-restaurants-subtitle {
+  font-weight: 500;
+  font-size: 13px;
+  line-height: 20px;
+  color: #64748b;
+  margin: 0;
+}
+
+.restaurants-controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.search-input-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 6px 12px;
+  width: 100%;
+  max-width: 260px;
+}
+
+.search-icon {
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.restaurants-search-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #1e293b;
+  width: 100%;
+}
+
+.sort-by-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sort-by-icon {
+  font-size: 22px;
+  color: #475569;
+}
+
+.sort-by-label {
+  font-weight: 500;
+  font-size: 15px;
+  color: #475569;
+  margin: 0;
+}
+
+.sort-by-select {
+  border: none;
+  background-color: transparent;
+  font-weight: 600;
+  font-size: 15px;
+  color: #475569;
+  outline: none;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.restaurants-divider {
+  border: none;
+  border-top: 1px solid #cbd5e1;
+  margin: 20px 0 0;
+}
+
+@media screen and (min-width: 768px) {
+  .restaurants-header-top {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .popular-restaurants-heading {
+    font-size: 32px;
+    line-height: 40px;
+  }
+
+  .popular-restaurants-subtitle {
+    font-size: 15px;
+  }
+
+  .restaurants-controls-row {
+    justify-content: flex-end;
+  }
+}

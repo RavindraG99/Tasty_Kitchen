@@ -1,0 +1,41 @@
+.something-wrong-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 48px 24px;
+}
+
+.something-wrong-img {
+  width: 220px;
+  max-width: 100%;
+  margin-bottom: 16px;
+}
+
+.something-wrong-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 0 0 8px;
+}
+
+.something-wrong-text {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0 0 20px;
+}
+
+.retry-btn {
+  background-color: #f7931e;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.retry-btn:hover {
+  background-color: #ea580c;
+}
