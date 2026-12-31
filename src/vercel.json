@@ -1,0 +1,12 @@
+{
+    "version":2,
+    "name":"Tasty_Kitchen",
+    "builds":[
+        {
+            "src":"./*",
+            "use":"@vercel/static"
+        }
+    ]
+
+    
+}
